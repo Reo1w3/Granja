@@ -1,0 +1,51 @@
+:root {
+  /* Earthy/Nature Theme */
+  --color-primary: #2d6a4f;
+  --color-primary-dark: #1b4332;
+  --color-secondary: #d8f3dc;
+  --color-accent: #52b788;
+
+  --color-text: #1f2937;
+  --color-text-light: #6b7280;
+  --color-bg: #f3f4f6;
+  --color-white: #ffffff;
+  --color-danger: #ef4444;
+
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+
+  --font-family: 'Inter', system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+input,
+button,
+select,
+textarea {
+  font: inherit;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--color-primary-dark);
+  font-weight: 600;
+}

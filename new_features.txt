@@ -1,0 +1,1 @@
+- el tablero deberian ser botones que al presionarlos de una lista de los animales que estan en ese estado
